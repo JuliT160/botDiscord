@@ -1,0 +1,18 @@
+# Discord Bot Configuration
+DISCORD_TOKEN=tu_token_del_bot_aqui
+GUILD_ID=id_de_tu_servidor_discord
+
+# Server Configuration
+SCREEN_NAME=mc
+SERVER_PATH=/home/usuario/minecraft
+SERVER_START_COMMAND=java -Xmx2G -Xms1G -jar server.jar nogui
+
+# Bot Permissions
+# ACCESS_MODE opciones: 'users' (solo usuarios específicos), 'channels' (todos en canales específicos), 'all' (todos)
+ACCESS_MODE=users
+
+# Si usas ACCESS_MODE=users - IDs de usuarios autorizados
+AUTHORIZED_USERS=123456789012345678,987654321098765432
+
+# Si usas ACCESS_MODE=channels - IDs de canales autorizados (click derecho en canal → Copiar ID)
+AUTHORIZED_CHANNELS=123456789012345678,987654321098765432

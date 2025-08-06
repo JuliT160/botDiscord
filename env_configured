@@ -1,0 +1,18 @@
+# Discord Bot Configuration
+DISCORD_TOKEN=tu_token_del_bot_aqui
+GUILD_ID=id_de_tu_servidor_discord
+
+# Server Configuration
+SCREEN_NAME=mc
+SERVER_PATH=/root/cosasMiacra
+SERVER_START_COMMAND=./run.sh
+
+# Bot Permissions
+# ACCESS_MODE opciones: 'users' (solo usuarios específicos), 'channels' (todos en canales específicos), 'all' (todos)
+ACCESS_MODE=channels
+
+# Si usas ACCESS_MODE=users - IDs de usuarios autorizados
+AUTHORIZED_USERS=123456789012345678,987654321098765432
+
+# Si usas ACCESS_MODE=channels - IDs de canales autorizados (click derecho en canal → Copiar ID)
+AUTHORIZED_CHANNELS=id_del_canal_donde_quieres_el_bot
